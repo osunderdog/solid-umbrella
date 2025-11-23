@@ -2,4 +2,8 @@
 
 pub mod simulator;
 pub mod models;
-mod imtypes;
+pub mod imtypes;
+
+pub mod error;
+pub mod services;
+pub mod message;

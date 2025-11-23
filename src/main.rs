@@ -1,5 +1,7 @@
-use desrust::simulator::{Connector, Message, Simulation, Services};
-use desrust::models::{Model};
+use desrust::message::Message;
+use desrust::simulator::Simulation;
+use desrust::models::{Connector, Model};
+use desrust::services::Services;
 
 fn main() {
     let models = vec![Model::default(); 10];

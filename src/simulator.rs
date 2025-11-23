@@ -1,14 +1,8 @@
 use crate::imtypes;
 use crate::imtypes::IMTypeVec;
-use crate::models::Model;
-
-#[derive(Debug, Default, Clone)]
-pub struct Connector;
-#[derive(Debug, Default, Clone)]
-pub struct Message;
-#[derive(Debug, Default, Clone)]
-pub struct Services;
-
+use crate::message::Message;
+use crate::models::{Connector, Model};
+use crate::services::Services;
 
 #[derive(Clone, Default, Debug)]
 pub struct Simulation {
@@ -28,4 +22,6 @@ impl Simulation {
             services
         }
     }
+
+    pub run_to()
 }
