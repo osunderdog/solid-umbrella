@@ -6,7 +6,7 @@ use crate::error::Result;
 pub struct Model;
 
 
-trait Des {
+pub trait Des {
     fn events_ext(&self, message:Message, services:Services) -> Result<()>;
     fn events_int(&self, services: Services) -> Result<Vec<Message>>;
     fn time_advance(&self, time_delta: DESDuration);
@@ -25,6 +25,8 @@ impl Des for Model {
         todo!()
     }
 }
+
+impl Model {}
 
 
 #[derive(Debug, Default, Clone)]
